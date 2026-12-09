@@ -1,35 +1,34 @@
-# Hossein
+<img src="assets/profile-banner.jpg" alt="Hossein" width="100%">
 
-I build Windows desktop tools, Linux networking utilities, and Python automation. My public projects cover per-app WireGuard routing, cloud server management, and Persian-language media processing.
+## Windows desktop, Linux networking, and Python automation
 
-## Selected projects
+I build desktop apps and tools for managing networks, cloud servers, and media workflows.
 
-### RouteDesk · Windows desktop and release engineering
+## Featured project
 
-A C#/.NET desktop app that lets users choose which Windows applications send traffic through WireGuard. It includes an offline installer that bundles the connection prerequisites and detects compatible installations. GitHub Actions builds x64, ARM64, and x86 packages and verifies offline installation on a disconnected Windows x64 runner.
+### RouteDesk
 
-[Repository](https://github.com/hosseinpv1379/RouteDesk) · [Offline installation test](https://github.com/hosseinpv1379/RouteDesk/actions/runs/48357301719)
+**Per-app WireGuard routing for Windows.** RouteDesk lets users choose which apps use a WireGuard connection. Its offline installer bundles the connection prerequisites and detects compatible installations already on the system.
 
-### ServerManagerBot · Cloud automation
+GitHub Actions builds x64, ARM64, and x86 packages. The offline installer was verified on a disconnected Windows x64 runner without .NET Desktop Runtime 10.
 
-A Python Telegram bot for managing servers across multiple Hetzner Cloud accounts. It uses the official Hetzner Cloud SDK for server lifecycle operations and SSH key management, with access restricted to configured Telegram administrators.
+`C#` `.NET` `PowerShell` `Inno Setup` `GitHub Actions`
 
-[Repository](https://github.com/hosseinpv1379/ServerManagerBot)
+[Source code](https://github.com/hosseinpv1379/RouteDesk) · [Windows releases](https://github.com/hosseinpv1379/RouteDesk/releases) · [Offline test](https://github.com/hosseinpv1379/RouteDesk/actions/runs/48357301719)
 
-### Persian subtitle and dubbing bot · Media processing
+## More projects
 
-A Telegram bot that generates Persian subtitles and dubbed audio for YouTube videos. It reports job progress in chat and provides a web player with selectable subtitles and a separate SRT download. The repository includes Docker Compose setup.
+**[ServerManagerBot](https://github.com/hosseinpv1379/ServerManagerBot)** · Cloud automation<br>
+A Python Telegram bot for managing servers and SSH keys across Hetzner Cloud accounts, with access limited to configured administrators.
 
-[Repository](https://github.com/hosseinpv1379/yt)
+**[Persian subtitle and dubbing bot](https://github.com/hosseinpv1379/yt)** · Media processing<br>
+A Docker Compose–deployable Telegram bot that generates Persian subtitles and dubbed audio for YouTube videos, reports progress, and provides a web player and SRT downloads.
 
-### virtlink · Linux networking
-
-A Linux tunnel management utility with an interactive shell setup for creating, configuring, and running GRE, IPIP, and WireGuard tunnels as services.
-
-[Repository and releases](https://github.com/hosseinpv1379/virtlink)
+**[virtlink](https://github.com/hosseinpv1379/virtlink)** · Linux networking<br>
+An interactive Linux utility for configuring and running GRE, IPIP, and WireGuard tunnels as services.
 
 ## Technical skills
 
-- **Languages** — C#, Python, PowerShell, Bash
-- **Platforms and tooling** — .NET, Windows, Linux, Docker Compose, GitHub Actions, Inno Setup
-- **Networking and integration** — WireGuard, Linux tunnels, Telegram Bot API, Hetzner Cloud SDK
+- **Languages** · C#, Python, PowerShell, Bash
+- **Build and deployment** · .NET, Windows, Linux, Docker Compose, GitHub Actions, Inno Setup
+- **Networking and integration** · WireGuard, Linux tunnels, Telegram Bot API, Hetzner Cloud SDK
